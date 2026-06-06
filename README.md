@@ -3,7 +3,7 @@
 **Sifat Ujian:** Tugas Proyek (Take Home Project)
 
 ## Anggota Kelompok (WCDO6 - KEL02)
-* **Nama:** [Isi Nama Kamu] - [Isi NIM Kamu]
+* **Nama:** [Gempur Mahya Reksa] - [25120300021]
 * **Nama Teman:** [Isi Nama Temanmu] - [Isi NIM Temanmu] (Jika nanti aktif)
 
 ---
